@@ -1,0 +1,15 @@
+ok   D_2 has (2^p-1) 2^(p-1) = 6 vertices
+ok   D_3 has (2^p-1) 2^(p-1) = 28 vertices
+ok   D_4 has (2^p-1) 2^(p-1) = 120 vertices
+ok   D_2: longest transitive tournament has 2 vertices (control: 2 is reached, 3 is not)
+ok   D_3: longest transitive tournament has 3 vertices (control: 3 is reached, 4 is not)
+ok   number of forward independent tuples: enumeration = formula (p, s) = (2,3), (3,4), (3,5)
+ok   the same number from the definition for (2,3): 72
+ok   F <= N^s 2^(2 + 3s/2 - s^2/2) for 4 <= s <= 120
+ok   control: with -s/2 in place of 3s/2 the bound is false for 8 <= s <= 120
+ok   first moment below 1 for 2 <= r <= 8, 4 <= s <= 60
+ok   control: with s + 4 in place of s - 4 the first moment is not below 1 (r = 4, s = 200)
+ok   4-colouring of K_181 without a monochromatic K_9, found in attempt 1
+ok   control: the clique search finds a K_5 in the first colour
+ok   control: after planting a K_9 the search finds it
+ALL CHECKS PASSED

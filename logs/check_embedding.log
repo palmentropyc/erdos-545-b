@@ -1,0 +1,17 @@
+ok   Step 1: E|A| >= N2 f(d)/f(N1), exact, 30 cases
+ok   Step 2: E W <= C(N2,k)/N1^k, exact, 30 cases (largest ratio 1.000)
+ok   complete bipartite host: equality in Step 2
+ok   control: the bound with N1 + 1 in place of N1 is violated
+     k=1 |P|=5 |Q|=6 density 1/2 |V1|=60 |V2|=72: runs so far 10
+     k=1 |P|=4 |Q|=5 density 1/3 |V1|=72 |V2|=90: runs so far 16
+     k=2 |P|=8 |Q|=5 density 1/2 |V1|=192 |V2|=120: runs so far 26
+     k=2 |P|=12 |Q|=6 density 1/2 |V1|=288 |V2|=144: runs so far 36
+     k=2 |P|=7 |Q|=4 density 1/3 |V1|=378 |V2|=216: runs so far 42
+     k=3 |P|=6 |Q|=4 density 1/2 |V1|=288 |V2|=192: runs so far 48
+     k=3 |P|=9 |Q|=5 density 1/2 |V1|=432 |V2|=240: runs so far 53
+ok   the proof run as an algorithm: 53 runs, every result is a copy (at most 14 choices of T, 10 of phi); 9 instances skipped because C(|A|,k) > 60000
+ok   control: a map that is not injective is rejected
+ok   control: deleting one used edge of the host makes the check fail
+ok   control: in a host without K_{2,2} (below the density of the theorem) no copy is returned: no T found
+ok   k(P) = 3 for three vertices of degree 5 and one of degree 1
+ALL CHECKS PASSED

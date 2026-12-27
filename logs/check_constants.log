@@ -1,0 +1,26 @@
+ok   (k-1)/2^(k-1) <= 1/2
+ok   k = 1: B/p >= 23/8 >= 5/2
+ok   k >= 2: 2^(-1/k) * 23/4 - 1 >= 5/2
+ok   k^(1/k) <= 3^(1/3) <= 1.45 <= 1.5
+ok   B = 5p/2: c_j >= j + k for all k <= 9, p <= 40 (all j, l)
+ok   control: with B = 3p/2 the same inequality is violated, at (k,p,l,j) = (1, 1, 1, 1)
+     r = 4: last n <= 1500 at which the comparison fails: 298
+ok   r = 4: comparison holds for 302 <= n < 1500
+ok   5 <= r <= 40: holds for sampled n in [302, 700]
+ok   control: r = 3: the comparison fails for every n < 1500
+ok   r = 4 with a <= n/(100 log2 r) deleted vertices: holds for 620 <= n < 1500
+ok   same for 5 <= r <= 20 and sampled n
+ok   g(302) = 0.133888 > 0 for r = 4
+ok   control: g(299) = -0.0947126 < 0
+ok   g increasing in n from 302 on
+ok   with deletion: g(620) = 0.318563 > 0 for r = 4
+ok   increasing in n from 620 on
+ok   increasing in r from r = 4 on
+ok   7(n^2+n-2) <= 8 n^2
+     Johst-Person exponent 2 sqrt(rm) log2 r is below the exponent (r-1)n/2 exactly from r = 724 on (r < 5000)
+ok   Johst and Person with Bradac: the bipartite case for large m exactly from r = 724 on
+     Fox-Sudakov exponent 4 sqrt(m) log2 r is below the exponent (r-1)n/2 exactly from r = 29 on (r < 5000)
+ok   Fox and Sudakov with Bradac: the bipartite case for large m exactly from r = 29 on
+ok   K_321 has an 8-colouring with all colour degrees equal to 40, so R_8(K_{1,41}) > 321
+ok   control: 6 r^(k-1) h = 252 is not an upper bound; 6 r^k h = 2016 is not contradicted
+ALL CHECKS PASSED
