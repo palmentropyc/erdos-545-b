@@ -50,3 +50,6 @@ A second Claude agent refereed the note. It rederived every proof and found no g
 - Linear bounds for degenerate bipartite graphs (Lee; Chen and Lin) and Yu's result for two colours were missing.
 
 Opened after the review: the paper of Alon, Krivelevich and Sudakov (pages with Theorem 6.1 and the remarks), the statements of 0707.4159, 1505.04773, 1507.00547, 2609.32937, 2609.40288, and the abstracts of 2612.04043 and zenodo.24722892.
+
+## Changes after the review at erdosproblemaday.com (28 December 2026)
+The power −k of the weight together with the k-th moment is now credited to Lee, arXiv:1505.04773, Lemma 2.2 (body.md, PROOF.md: the comparison with earlier work and the credits). No statement and no step of a proof changed.
